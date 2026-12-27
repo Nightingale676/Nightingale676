@@ -2,3 +2,7 @@
 <p align="center">
   <img src="https://comic-clock.nidhisingari.workers.dev/?sparkles=1" alt="IST calendar and comic flip clock with sparkles" width="600" />
 </p>
+
+<p align="center">
+  <img src="./about-vinyl.svg" alt="About and stack vinyl record" width="600" />
+</p>
